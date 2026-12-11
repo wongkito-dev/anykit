@@ -1,0 +1,106 @@
+/*
+ * Anykit design tokens.
+ * Self-hosters: change the values in :root (or add a [data-theme] block)
+ * to re-colour the whole application. Components never hard-code colours.
+ */
+:root,
+[data-theme='paper'] {
+  --color-background: #f5f1e8;
+  --color-surface: #ffffff;
+  --color-primary: #b8e0d2;
+  --color-secondary: #ffd6a5;
+  --color-accent: #ff8fa3;
+  --color-text: #1f1f1f;
+  --color-text-muted: #4a4a4a;
+  --color-border: #1f1f1f;
+  /* Text placed on primary / secondary / accent fills. */
+  --color-on-fill: #1f1f1f;
+
+  --color-info: #cfe3ff;
+  --color-success: #c8f0c2;
+  --color-warning: #ffe8a3;
+  --color-danger: #ffc2c2;
+  --color-focus: #2f5bff;
+  /* Signature pad / PDF page background: stays light in every theme. */
+  --color-paper: #ffffff;
+  --color-paper-guide: #8a8a8a;
+
+  --border-width: 2px;
+  --border-radius: 8px;
+  --shadow-offset: 4px;
+  --shadow-color: #1f1f1f;
+
+  --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+  --container: 1120px;
+
+  color-scheme: light;
+}
+
+[data-theme='ocean'] {
+  --color-background: #eaf2f8;
+  --color-surface: #ffffff;
+  --color-primary: #9fd3ff;
+  --color-secondary: #c3f0e6;
+  --color-accent: #ffc36b;
+  --color-text: #0f1b2d;
+  --color-text-muted: #3c4a5e;
+  --color-border: #0f1b2d;
+  --color-on-fill: #0f1b2d;
+  --shadow-color: #0f1b2d;
+}
+
+[data-theme='citrus'] {
+  --color-background: #fffbea;
+  --color-surface: #ffffff;
+  --color-primary: #d4f36b;
+  --color-secondary: #ffcf5c;
+  --color-accent: #ff9d6c;
+  --color-text: #1c1c14;
+  --color-text-muted: #4b4b3c;
+  --color-border: #1c1c14;
+  --color-on-fill: #1c1c14;
+  --shadow-color: #1c1c14;
+}
+
+[data-theme='mono'] {
+  --color-background: #f2f2f2;
+  --color-surface: #ffffff;
+  --color-primary: #ffffff;
+  --color-secondary: #e3e3e3;
+  --color-accent: #ffe600;
+  --color-text: #000000;
+  --color-text-muted: #333333;
+  --color-border: #000000;
+  --color-on-fill: #000000;
+  --shadow-color: #000000;
+  --border-width: 3px;
+}
+
+[data-theme='midnight'] {
+  --color-background: #17171c;
+  --color-surface: #22222a;
+  --color-primary: #7ed6b8;
+  --color-secondary: #f5c07a;
+  --color-accent: #ff8fa3;
+  --color-text: #f4f1ea;
+  --color-text-muted: #c4c0b6;
+  --color-border: #f4f1ea;
+  --color-on-fill: #141418;
+  --color-info: #a9c8ff;
+  --color-success: #9fe0a0;
+  --color-warning: #f5d77a;
+  --color-danger: #ffaaaa;
+  --color-focus: #8fb0ff;
+  --shadow-color: #000000;
+  color-scheme: dark;
+}

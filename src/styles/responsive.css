@@ -1,0 +1,80 @@
+@media (max-width: 960px) {
+  .sign-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 860px) {
+  .site-header .nav__toggle {
+    display: inline-flex;
+  }
+
+  .nav {
+    display: none;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-4);
+    padding: var(--space-4) var(--space-5) var(--space-5);
+    background: var(--color-background);
+    border-bottom: var(--border-width) solid var(--color-border);
+  }
+
+  .nav.is-open {
+    display: flex;
+  }
+
+  .nav__list {
+    flex-direction: column;
+  }
+
+  .nav__link {
+    padding: var(--space-3);
+  }
+
+  .steps,
+  .grid--2,
+  .compare {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding-inline: var(--space-4);
+  }
+
+  .hero {
+    padding-block: var(--space-7);
+  }
+
+  .card {
+    padding: var(--space-4);
+  }
+
+  .file-row,
+  .image-row {
+    flex-wrap: wrap;
+  }
+
+  .file-row__actions,
+  .image-row__actions {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .hero__actions .button {
+    flex: 1 1 100%;
+  }
+
+  .page-grid {
+    grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+  }
+
+  .dropzone {
+    min-height: 170px;
+  }
+}

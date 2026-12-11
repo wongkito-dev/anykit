@@ -1,0 +1,29 @@
+# Example Apache configuration for Anykit. Copy to dist/.htaccess
+# (requires mod_headers and mod_mime; AllowOverride must permit it).
+# Keep the headers in sync with security.config.ts.
+
+AddType text/javascript .mjs
+AddType application/wasm .wasm
+
+<IfModule mod_headers.c>
+    Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; connect-src 'self' blob: data:; img-src 'self' blob: data:; style-src 'self'; font-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'; manifest-src 'self'"
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "DENY"
+    Header always set Referrer-Policy "no-referrer"
+    Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(), serial=(), bluetooth=(), hid=(), interest-cohort=()"
+    Header always set Cross-Origin-Opener-Policy "same-origin"
+    Header always set Cross-Origin-Resource-Policy "same-origin"
+    # Enable only when served over HTTPS:
+    # Header always set Strict-Transport-Security "max-age=63072000; includeSubDomains"
+
+    # Hashed build assets can be cached forever (Apache 2.4+).
+    <If "%{REQUEST_URI} =~ m#/assets/#">
+        Header set Cache-Control "public, max-age=31536000, immutable"
+    </If>
+</IfModule>
+
+# Anykit never accepts uploads.
+LimitRequestBody 1024
+
+DirectoryIndex index.html
+Options -Indexes
